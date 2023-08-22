@@ -1,0 +1,5 @@
+# Digital Viewer and Validator (DVV) Reference Materials
+
+* [Download the DVV User Guide](https://www.loc.gov/ndnp/tools/DVV2UserGuide_04_07_2023.pdf) (PDF, 1.7 KB) for detailed system requirements, installation instructions, and tips for using and troubleshooting DVV Version 2.3.0.
+
+* [Troubleshooting DVV]
