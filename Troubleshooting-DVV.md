@@ -5,7 +5,7 @@ As a general rule, we recommend the following steps when first troubleshooting e
 
 * Check the DVV Systems Requirements page (in User's Guide) for appropriate Java set-up.
 * View command line error messages and log files in dvv2/home directory for additional clues.
-* Check the DVV [Current Version Status page] for known bugs.
+
 To report an issue, please contact ndnptech@loc.gov.
 
 ## Download and Startup Issues 
