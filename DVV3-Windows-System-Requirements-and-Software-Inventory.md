@@ -1,4 +1,3 @@
-# DVV3 Windows System Requirements and Software Inventory
 Version 3.0.0
 
 ## System Requirements
