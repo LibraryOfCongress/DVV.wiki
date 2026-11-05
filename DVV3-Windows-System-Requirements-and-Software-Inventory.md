@@ -1,4 +1,4 @@
-Version 3.0.0
+**DVV3 Version 3.0.0**
 
 ## System Requirements
 **Operating System** – DVV3 has been configured to run on 64-bit Windows 10 and Windows 11. It has been tested on Windows 11. Windows 11 is recommended.
