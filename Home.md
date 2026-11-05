@@ -1,7 +1,7 @@
 # Digital Viewer and Validator (DVV) Reference Materials
 ## DVV3
 * Download the DVV3 User Guide (Coming soon)
-* DVV3 Windows System Requirements and Software Inventory (Coming soon)
+* [DVV3 Windows System Requirements and Software Inventory](https://github.com/LibraryOfCongress/DVV/wiki/DVV3-Windows-System-Requirements-and-Software-Inventory)
 
 
 ***
