@@ -1,4 +1,4 @@
-# Troubleshooting DVV
+# Troubleshooting DVV2
 You may encounter some errors when launching DVV Version 2. These are also printed in the [DVV User’s Guide (PDF)](https://www.loc.gov/ndnp/tools/DVV2UserGuide_04_07_2023.pdf).
 
 As a general rule, we recommend the following steps when first troubleshooting errors:
